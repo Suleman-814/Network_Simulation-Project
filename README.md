@@ -51,4 +51,3 @@ This project will only work inside GNS3. Without GNS3, the project cannot be tes
 - Hands-on simulation experience
 
 **Thank You!!**
-Stay Connected!!
